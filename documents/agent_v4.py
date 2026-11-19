@@ -2,15 +2,15 @@ import os
 from openai import OpenAI
 from dotenv import load_dotenv
 import json
-from tools_v2 import TOOLS_SCHEMA, TOOLS
+from documents.tools_v2 import TOOLS_SCHEMA, TOOLS
 
-# goal agent run mulple time to get final answer
+# change to luna6 model
 
 # settings
 load_dotenv()
 OPENAI_API_KEY = os.environ["OPENAI_API_KEY"]
 client = OpenAI(api_key=OPENAI_API_KEY)
-MODEL = "gpt-4o-mini"
+MODEL = "gpt-6-luna"
 
 try:
     with open("systems.md", "r", encoding="utf-8") as file:
@@ -32,6 +32,8 @@ def chat(user_message):
             model=MODEL,
             messages=messages,
             tools=TOOLS_SCHEMA,
+            tool_choice="auto",
+            reasoning_effort="none"
         )
 
         message = response.choices[0].message

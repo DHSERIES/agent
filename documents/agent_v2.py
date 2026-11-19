@@ -4,7 +4,7 @@ from openai import OpenAI
 from dotenv import load_dotenv
 from pathlib import Path
 import json
-from tools_v2 import TOOLS_SCHEMA, TOOLS
+from documents.tools_v2 import TOOLS_SCHEMA, TOOLS
 
 # goal agent run multiple tools in one turn, and return the final answer to user
 
