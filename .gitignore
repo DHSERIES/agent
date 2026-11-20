@@ -1,0 +1,17 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+/.aws/
+
+# Python environment and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Test and evaluation outputs
+.pytest_cache/
+.deepeval/
+.coverage
+.coverage.*
+htmlcov/

@@ -1,0 +1,7 @@
+# Merge this setting into your own SearXNG settings.yml.
+# Enabling JSON API output is required for the web tool.
+use_default_settings: true
+search:
+  formats:
+    - html
+    - json
