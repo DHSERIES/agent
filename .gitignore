@@ -15,3 +15,6 @@ __pycache__/
 .coverage
 .coverage.*
 htmlcov/
+
+# Local agent workspace
+/tool_bags/workspace/
