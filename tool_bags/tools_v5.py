@@ -1,8 +1,6 @@
 from ._list_file import list_files
 from ._read_file import read_file
-from ._web_tools import web_tool
 from ._write_file import write_file
-from .searxng_bm25_agent_tool.web_tool import WEB_TOOL_SCHEMA
 
 
 # ----- Tool schemas -----
@@ -68,8 +66,7 @@ TOOLS_SCHEMA = [
                 "additionalProperties": False
             }
         }
-    },
-    WEB_TOOL_SCHEMA,
+    }
 ]
 
 
@@ -79,5 +76,4 @@ TOOLS = {
     "list_files": list_files,
     "read_file": read_file,
     "write_file": write_file,
-    "web_tool": web_tool,
 }
